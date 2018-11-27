@@ -19,5 +19,10 @@ UpdateMethod update = () -> {
 
 anim.setUpdateMethod(update);
 
+/*
+ * To start the animator
+ */
+anim.start();
+
 [...]
 </code></pre>
