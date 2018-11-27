@@ -19,8 +19,5 @@ UpdateMethod update = () -> {
 
 anim.setUpdateMethod(update);
 
-
-
-
 [...]
 </code></pre>
