@@ -34,6 +34,7 @@ GameObject obj4 = new GameObject("Herbem", 34, 2110, 1, 0.5f, 174);
 [...]</code></pre>
 
 ### Components 
+[(Go to Components folder)](https://github.com/1Programm/PhysiEngine/tree/master/PhysiEngine/src/com/github/physiengine/components)
 
 <pre><code>[...]
 
