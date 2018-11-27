@@ -1,5 +1,8 @@
 ### - FPSAnimator -
 
+The FPSAnimator is designed to update something. <br>
+It can be used to update a method or automate updating GameObjects
+
 <pre><code>[...]
 
 /* 
