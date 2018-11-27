@@ -55,6 +55,18 @@ obj1.removeComponent("image");
 obj1.addComponent(new Image().setColor(Color.BLUE));
 
 /*
+ * You can also create a component with a new name
+ * (Remove the Image first ...)
+ */
+obj1.removeComponent("image");
+obj1.addComponent(new Image().setColor(Color.ORANGE), "OrangeImage");
+
+/*
+ * You can get the Image now with the new name:
+ */
+Image orangeImage = (Image)obj1.getComponent("OrangeImage");
+
+/*
  * Adds a Model component to the GameObject.
  * The Model_Rectangle Model is a Rectangle, that is around the position of the GameObject
  * The size would be 20 by 20 Steps
