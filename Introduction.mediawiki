@@ -1,3 +1,7 @@
-Welcome to the PhysiEngine wiki!
+This is a simple project, which started as a small idea and grew very fast into a complex PhysicsEngine.
 
-This is a simple Physics Engine Project...
+Created by:
+ - Räuber
+ - Jurob13
+ - Byrus
+ - Jafla
