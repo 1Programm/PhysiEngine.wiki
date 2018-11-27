@@ -1,4 +1,5 @@
 ### - FPSAnimator -
+[(Go to FPSAnimator class)](https://github.com/1Programm/PhysiEngine/blob/master/PhysiEngine/src/com/github/physiengine/engine/FPSAnimator.java)
 
 The FPSAnimator is designed to update something. <br>
 It can be used to update a method or automate updating GameObjects
