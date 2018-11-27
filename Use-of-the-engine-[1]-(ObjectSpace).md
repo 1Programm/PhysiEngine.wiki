@@ -24,3 +24,50 @@ anim.setSpace(space);
 
 [...]
 </code></pre>
+
+### Adding GameObjects...
+
+<pre><code>[...]
+
+/*
+ * Creating a Space which will automatically add GameObjects
+ */
+ObjectSpace space1 = new ObjectSpace(true);
+
+/*
+ * obj1 will be added to space1
+ */
+GameObject obj1 = new GameObject();
+
+/*
+ * Creating a new ObjectSpace ... 
+ * Now all objects are added to this Space from now on
+ */
+ObjectSpace space2 = new ObjectSpace(true);
+
+/*
+ * Creating an ObjectSpace which will not automatically add new GameObjects to itself
+ * You have to add GameObjects manually now
+ */
+ObjectSpace space3 = new ObjectSpace(false);
+
+/*
+ * obj2 will be added to space2 (not to space3 !)
+ */
+GameObject obj2 = new GameObject();
+
+/*
+ * obj3 is added to space3 (not to space2 !)
+ */
+GameObject obj3 = space3.add();
+
+/*
+ * You can pass in the same parameters as you would when you create a GameObject
+ */
+GameObject obj4_0 = space3.add("Peter1");
+GameObject obj4_1 = space3.add("Peter2", 100, 100);
+GameObject obj4_2 = space3.add("Peter3", 100, 200, 2, 1);
+GameObject obj4_3 = space3.add("Peter", 200, 100, 3, 2.5f, 90);
+
+[...]
+</code></pre>
