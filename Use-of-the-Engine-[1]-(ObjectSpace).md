@@ -57,7 +57,8 @@ ObjectSpace space3 = new ObjectSpace(false);
 GameObject obj2 = new GameObject();
 
 /*
- * obj3 is added to space3 (not to space2 !)
+ * Create a GameObject from a Space.
+ * This creates an empty GameObject and adds it only to the space3!
  */
 GameObject obj3 = space3.add();
 
