@@ -1,7 +1,7 @@
 <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-engine-%5B1%5D-(ObjectSpace)" class="previous">&laquo; Previous |</a>
 <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B3%5D-(GameObject)" class="next">Next &raquo;</a>
 
-# Tag System
+# - Tag System -
 
 Tagging objects makes it easier to reference a special group of objects.
 You can get all GameObjects witch a special Tag (or Tags) from an ObjectSpace.
