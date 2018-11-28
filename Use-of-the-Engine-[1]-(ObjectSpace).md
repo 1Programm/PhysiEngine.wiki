@@ -75,7 +75,7 @@ GameObject obj4_3 = space3.add("Peter", 200, 100, 3, 2.5f, 90);
 [...]
 </code></pre>
 
-### Tags
+### Tag - System
 
 Tagging objects makes it easier to reference a special group of objects.
 You can get all GameObjects witch a special Tag (or Tags) from an ObjectSpace.
