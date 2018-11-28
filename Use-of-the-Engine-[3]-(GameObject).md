@@ -1,4 +1,4 @@
-<a href="#" class="previous">&laquo; Previous |</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B2%5D-(Tag-System)" class="previous">&laquo; Previous |</a>
 <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B4%5D-(Collision)" class="next">Next &raquo;</a>
 
 # - GameObject -
@@ -97,5 +97,5 @@ obj1.addComponent(new Material(100, 0.1f, 20));
 
 [...]</code></pre>
 
-<a href="#" class="previous">&laquo; Previous |</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B2%5D-(Tag-System)" class="previous">&laquo; Previous |</a>
 <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B4%5D-(Collision)" class="next">Next &raquo;</a>
