@@ -78,7 +78,43 @@ GameObject obj4_3 = space3.add("Peter", 200, 100, 3, 2.5f, 90);
 ### Tags
 
 Tagging objects makes it easier to reference a special group of objects.
-You can get all GameObjects witch a special Tag (or Tags) from an ObjectSpace
+You can get all GameObjects witch a special Tag (or Tags) from an ObjectSpace.
+
+When an Object has multiple Tags, the tags are sorted from the Tag with the smallest weight to the one with the highest.
+
+A Tag can have parenting Tags...
+
+<pre><code>[...]
+
+/*
+ * Existing Tags (weight, parents...):
+ *
+ * - GameElement    (0)               <- All Objects in the Game, which are not GuiElements
+ * - GuiElement     (0)               <- All Objects which are being used to create the GUI
+ * 
+ * - Entity         (1, GameElement)  <- All "living" beings in the Game (They can move)
+ * - Item           (1, GameElement)  <- All objects in the Game, which can be picked up by someone
+ * - Environment    (1, GameElement)  <- All objects, that can NOT move (they won't be updated - only displayed)
+ * 
+ * - Enemy          (2, Entity)       <- A living being, which is hostile towards the Player
+ * - Friend         (2, Entity)       <- A living being, which is on the same "team" as the Player
+ * - NeutralEntity  (2, Entity)       <- A living being, which is neither hostile towards the Player nor on the same team
+ * 
+ * - Interactable   (2, Environment)  <- An Object which can be activated, used, moved, triggered or some sort of action (If an Object has Entity and Interactable as Tags, the Environment tag will be deleted and 
+ * - Static
+ */
+
+/*
+ * Getting existing Tag
+ */
+Tag tag1 = Tag.FriendlyEntity;
+
+/*
+ * Creating custom Tag
+ */
+Tag tag2 = new Tag
+
+[...]</code></pre>
 
 <pre><code>[...]
 
@@ -93,8 +129,18 @@ ObjectSpace space = new ObjectSpace(false);
 GameObject player = space.add("The Hero", 200, 200);
 
 /*
- * Tagging the object
+ * Tagging the object with existing Tags
  */
-player.addTags(Tag.);
+player.addTags(Tag.FriendlyEntity, Tag.Player);
+
+/*
+ * Create a GameObject from the space
+ */
+GameObject enemy = space.add("Sweet Monster", 100, 200);
+
+/*
+ * Tagging the object with a custom new Tag
+ */
+
 
 [...]</code></pre>
