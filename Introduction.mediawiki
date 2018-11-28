@@ -1,3 +1,6 @@
+<a href="#" class="previous">&laquo; Previous |</a>
+<a href="#" class="next">Next &raquo;</a>
+
 This is a simple project, which started as a small idea and grew very fast into a complex PhysicsEngine.
 
 Created by:
@@ -5,3 +8,6 @@ Created by:
  - Jurob13
  - Byrus
  - Jafla
+
+<a href="#" class="previous">&laquo; Previous |</a>
+<a href="#" class="next">Next &raquo;</a>
