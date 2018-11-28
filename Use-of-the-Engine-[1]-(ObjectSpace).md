@@ -74,3 +74,27 @@ GameObject obj4_3 = space3.add("Peter", 200, 100, 3, 2.5f, 90);
 
 [...]
 </code></pre>
+
+### Tags
+
+Tagging objects makes it easier to reference a special group of objects.
+You can get all GameObjects witch a special Tag (or Tags) from an ObjectSpace
+
+<pre><code>[...]
+
+/*
+ * Creating an ObjectSpace which will not automatically add new GameObjects to itself
+ */
+ObjectSpace space = new ObjectSpace(false);
+
+/*
+ * Create a GameObject from the space.
+ */
+GameObject player = space.add("The Hero", 200, 200);
+
+/*
+ * Tagging the object
+ */
+player.addTags(Tag.);
+
+[...]</code></pre>
