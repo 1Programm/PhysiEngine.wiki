@@ -183,4 +183,10 @@ ArrayList<GameObject> taggedObjects1 = space.getObjects(Tag.Friend);
  */
 ArrayList<GameObject> taggedObjects2 = space.getObjects(Tag.Entity);
 
+/*
+ * Getting the first GameObject with this specific Tag
+ * (Tag)
+ */
+GameObject taggedObject = space.getObject(Tag.Entity); // Returns the player GameObject
+
 [...]</code></pre>
