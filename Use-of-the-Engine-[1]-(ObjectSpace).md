@@ -1,3 +1,5 @@
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Introduction" class="previous">&laquo; Previous |</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-engine-%5B1%5D-(ObjectSpace)" class="next">Next &raquo;</a>
 # - ObjectSpace -
 
 [(Go to ObjectSpace class)](https://github.com/1Programm/PhysiEngine/blob/master/PhysiEngine/src/com/github/physiengine/engine/ObjectSpace.java)
