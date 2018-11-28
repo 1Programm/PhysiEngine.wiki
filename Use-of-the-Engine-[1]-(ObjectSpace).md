@@ -1,6 +1,6 @@
 # - ObjectSpace -
 
-([Go to ObjectSpace class](https://github.com/1Programm/PhysiEngine/blob/master/PhysiEngine/src/com/github/physiengine/engine/ObjectSpace.java))
+[(Go to ObjectSpace class)](https://github.com/1Programm/PhysiEngine/blob/master/PhysiEngine/src/com/github/physiengine/engine/ObjectSpace.java)
 
 The class ObjectSpace is basically just a list for GameObjects. <br>
 They can be added to this list automatically.
