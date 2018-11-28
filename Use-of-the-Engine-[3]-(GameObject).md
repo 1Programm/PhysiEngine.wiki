@@ -2,7 +2,7 @@
 <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B4%5D-(Collision)" class="next">Next &raquo;</a>
 
 # - GameObject -
-[(Go to GameObject class)](https://github.com/1Programm/PhysiEngine/blob/master/PhysiEngine/src/com/github/physiengine/object/GameObject.java)
+[(To GameObject class)](https://github.com/1Programm/PhysiEngine/blob/master/PhysiEngine/src/com/github/physiengine/object/GameObject.java)
 
 ### Constructors
 
@@ -37,7 +37,7 @@ GameObject obj4 = new GameObject("Herbem", 34, 2110, 1, 0.5f, 174);
 [...]</code></pre>
 
 ### Components 
-[(Go to Components folder)](https://github.com/1Programm/PhysiEngine/tree/master/PhysiEngine/src/com/github/physiengine/components)
+[(To Components folder)](https://github.com/1Programm/PhysiEngine/tree/master/PhysiEngine/src/com/github/physiengine/components)
 
 <pre><code>[...]
 
