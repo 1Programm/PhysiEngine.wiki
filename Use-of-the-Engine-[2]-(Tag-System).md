@@ -1,3 +1,6 @@
+<a href="#" class="previous">&laquo; Previous |</a>
+<a href="#" class="next">Next &raquo;</a>
+
 # Tag System
 
 Tagging objects makes it easier to reference a special group of objects.
@@ -109,3 +112,6 @@ ArrayList<GameObject> taggedObjects2 = space.getObjects(Tag.Entity);
 GameObject taggedObject = space.getObject(Tag.Entity); // Returns the player GameObject
 
 [...]</code></pre>
+
+<a href="#" class="previous">&laquo; Previous |</a>
+<a href="#" class="next">Next &raquo;</a>
