@@ -4,7 +4,7 @@
 <li> <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B0%5D-(FPSAnimator)">FPSAnimator</a></li>
 <li> <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-engine-%5B1%5D-(ObjectSpace)">ObjectSpace</a></li>
 <li> <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B2%5D-(Tag-System)">Tag System</a></li>
-<li> <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B2%5D-(GameObject)">GameObject</a></li>
+<li> <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B3%5D-(GameObject)">GameObject</a></li>
 <li> <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B3%5D-(Collision)">Collision</a></li>
 </ul>
 </details>
