@@ -1,4 +1,4 @@
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Introduction" class="previous">&laquo; Previous |</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B0%5D-(FPSAnimator)" class="previous">&laquo; Previous |</a>
 <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-engine-%5B1%5D-(ObjectSpace)" class="next">Next &raquo;</a>
 
 # - ObjectSpace -
@@ -84,5 +84,5 @@ GameObject namedObject = space3.getObject("Peter3");
 [...]
 </code></pre>
 
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Introduction" class="previous">&laquo; Previous |</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B0%5D-(FPSAnimator)" class="previous">&laquo; Previous |</a>
 <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-engine-%5B1%5D-(ObjectSpace)" class="next">Next &raquo;</a>
