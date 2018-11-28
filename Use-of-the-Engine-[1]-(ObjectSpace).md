@@ -82,37 +82,57 @@ You can get all GameObjects witch a special Tag (or Tags) from an ObjectSpace.
 
 When an Object has multiple Tags, the tags are sorted from the Tag with the smallest weight to the one with the highest.
 
-A Tag can have parenting Tags...
+A Tag can have parenting Tags, which will be added to the Object as well (and their parent Tags and their parent Tags ...)
 
 <pre><code>[...]
 
 /*
+ * -----------------------------------------------------------------------------------------------------------------------
  * Existing Tags (weight, parents...):
  *
- * - GameElement    (0)               <- All Objects in the Game, which are not GuiElements
- * - GuiElement     (0)               <- All Objects which are being used to create the GUI
+ * - GameElement    (0)                - All Objects in the Game, which are not GuiElements
+ * - GuiElement     (0)                - All Objects which are being used to create the GUI
  * 
- * - Entity         (1, GameElement)  <- All "living" beings in the Game (They can move)
- * - Item           (1, GameElement)  <- All objects in the Game, which can be picked up by someone
- * - Environment    (1, GameElement)  <- All objects, that can NOT move (they won't be updated - only displayed)
+ * - Entity         (1, GameElement)   - All "living" beings in the Game (They can move)
+ * - Item           (1, GameElement)   - All objects in the Game, which can be picked up by someone
+ * - Environment    (1, GameElement)   - All objects, that can NOT move (they won't be updated - only displayed)
  * 
- * - Enemy          (2, Entity)       <- A living being, which is hostile towards the Player
- * - Friend         (2, Entity)       <- A living being, which is on the same "team" as the Player
- * - NeutralEntity  (2, Entity)       <- A living being, which is neither hostile towards the Player nor on the same team
+ * - Enemy          (2, Entity)        - A living being, which is hostile towards the Player
+ * - Friend         (2, Entity)        - A living being, which is on the same "team" as the Player
+ * - NeutralEntity  (2, Entity)        - A living being, which is neither hostile towards the Player nor on the same team
  * 
- * - Interactable   (2, Environment)  <- An Object which can be activated, used, moved, triggered or some sort of action (If an Object has Entity and Interactable as Tags, the Environment tag will be deleted and 
- * - Static
+ * - Interactable   (2, Environment)   - An Object which can be activated, used, moved, triggered or some sort of action
+ * (If an Object has Entity and Interactable as Tags, the Environment tag will be deleted and the Object will be updated)
+ * -----------------------------------------------------------------------------------------------------------------------
  */
+
 
 /*
  * Getting existing Tag
  */
-Tag tag1 = Tag.FriendlyEntity;
+Tag tag1 = Tag.Friend;
 
 /*
  * Creating custom Tag
+ * (name, weight, parents...)
  */
-Tag tag2 = new Tag
+Tag tag2 = new Tag("MyTag", 10);
+
+Tag tag3 = new Tag("MyTag2", 9, Enviroment, Interactable);
+
+/*
+ * Adding new Tag to Tag - list
+ * You can assign Tags, which will be removed if this tag is added to an object
+ * (Tag, removeTags...)
+ */
+Tag.addTag(tag2);
+
+Tag.addTag(tag3, GuiElement); // When this tag is added the GameObject can never have a GuiElement - Tag
+
+/*
+ * Getting custom Tags...
+ */
+Tag tag4 = Tag.get("MyTag2"); // tag4 is equal to tag3
 
 [...]</code></pre>
 
