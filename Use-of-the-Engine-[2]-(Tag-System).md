@@ -1,4 +1,4 @@
-# Tag - System
+# Tag System
 
 Tagging objects makes it easier to reference a special group of objects.
 You can get all GameObjects witch a special Tag (or Tags) from an ObjectSpace.
