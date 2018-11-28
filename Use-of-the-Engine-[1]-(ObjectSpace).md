@@ -102,7 +102,7 @@ A Tag can have parenting Tags, which will be added to the Object as well (and th
  * - NeutralEntity  (2, Entity)        - A living being, which is neither hostile towards the Player nor on the same team
  * 
  * - Interactable   (2, Environment)   - An Object which can be activated, used, moved, triggered or some sort of action
- * (If an Object has Entity and Interactable as Tags, the Environment tag will be deleted and the Object will be updated)
+ *   (If an Object has Entity and Interactable as Tags, the Environment tag will be deleted and the Object will be updated)
  * -----------------------------------------------------------------------------------------------------------------------
  */
 
