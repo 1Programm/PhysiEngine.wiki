@@ -1,5 +1,5 @@
 <a href="#" class="previous">&laquo; Previous |</a>
-<a href="#" class="next">Next &raquo;</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B3%5D-(GameObject)" class="next">Next &raquo;</a>
 
 # Tag System
 
@@ -114,4 +114,4 @@ GameObject taggedObject = space.getObject(Tag.Entity); // Returns the player Gam
 [...]</code></pre>
 
 <a href="#" class="previous">&laquo; Previous |</a>
-<a href="#" class="next">Next &raquo;</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B3%5D-(GameObject)" class="next">Next &raquo;</a>
