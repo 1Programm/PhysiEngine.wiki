@@ -27,3 +27,6 @@ anim.start();
 
 [...]
 </code></pre>
+
+<a href="#" class="previous">&laquo; Previous |</a>
+<a href="#" class="next">Next &raquo;</a>
