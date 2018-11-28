@@ -1,3 +1,6 @@
+<a href="#" class="previous">&laquo; Previous |</a>
+<a href="#" class="next">Next &raquo;</a>
+
 # - GameObject -
 [(Go to GameObject class)](https://github.com/1Programm/PhysiEngine/blob/master/PhysiEngine/src/com/github/physiengine/object/GameObject.java)
 
@@ -93,3 +96,6 @@ obj1.addComponent(new Controller_Keyboard("WASD"));
 obj1.addComponent(new Material(100, 0.1f, 20));
 
 [...]</code></pre>
+
+<a href="#" class="previous">&laquo; Previous |</a>
+<a href="#" class="next">Next &raquo;</a>
