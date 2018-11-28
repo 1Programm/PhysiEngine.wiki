@@ -1,3 +1,6 @@
+<a href="#" class="previous">&laquo; Previous |</a>
+<a href="#" class="next">Next &raquo;</a>
+
 # - FPSAnimator -
 [(Go to FPSAnimator class)](https://github.com/1Programm/PhysiEngine/blob/master/PhysiEngine/src/com/github/physiengine/engine/FPSAnimator.java)
 
