@@ -59,6 +59,8 @@ Tag tag4 = Tag.get("MyTag2"); // tag4 is equal to tag3
 
 [...]</code></pre>
 
+### Using Tags in the ObjectSpace
+
 <pre><code>[...]
 
 /*
