@@ -72,6 +72,12 @@ GameObject obj4_1 = space3.add("Peter2", 100, 100);
 GameObject obj4_2 = space3.add("Peter3", 100, 200, 2, 1);
 GameObject obj4_3 = space3.add("Peter", 200, 100, 3, 2.5f, 90);
 
+/*
+ * Getting a GameObject with a specific name
+ * (String)
+ */
+GameObject namedObject = space3.getObject("Peter3");
+
 [...]
 </code></pre>
 
@@ -118,7 +124,7 @@ Tag tag1 = Tag.Friend;
  */
 Tag tag2 = new Tag("MyTag", 10);
 
-Tag tag3 = new Tag("MyTag2", 9, Enviroment, Interactable);
+Tag tag3 = new Tag("MyTag2", 9, Tag.Enviroment, Tag.Interactable);
 
 /*
  * Adding new Tag to Tag - list
@@ -127,7 +133,7 @@ Tag tag3 = new Tag("MyTag2", 9, Enviroment, Interactable);
  */
 Tag.addTag(tag2);
 
-Tag.addTag(tag3, GuiElement); // When this tag is added the GameObject can never have a GuiElement - Tag
+Tag.addTag(tag3, Tag.GuiElement); // When this tag is added the GameObject can never have a GuiElement - Tag
 
 /*
  * Getting custom Tags...
@@ -151,7 +157,7 @@ GameObject player = space.add("The Hero", 200, 200);
 /*
  * Tagging the object with existing Tags
  */
-player.addTags(Tag.FriendlyEntity, Tag.Player);
+player.addTags(Tag.Friend);
 
 /*
  * Create a GameObject from the space
@@ -161,6 +167,20 @@ GameObject enemy = space.add("Sweet Monster", 100, 200);
 /*
  * Tagging the object with a custom new Tag
  */
+enemy.addTags(new Tag("MyEnemyTag", 6, Tag.Enemy));
 
+/*
+ * Getting Tagged Objects from the space
+ * This list will contain the player GameObject
+ * (Tag...)
+ */
+ArrayList<GameObject> taggedObjects1 = space.getObjects(Tag.Friend);
+
+/*
+ * Getting Tagged Objects from the space
+ * This list will contain the player GameObject and the enemy GameObject
+ * (Tag...)
+ */
+ArrayList<GameObject> taggedObjects2 = space.getObjects(Tag.Entity);
 
 [...]</code></pre>
