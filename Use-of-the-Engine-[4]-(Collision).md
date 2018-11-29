@@ -62,7 +62,7 @@ obj.getTransform().rotate(90);
  * |     /      \     |   |
  * |  /            \  |   |
  * /                  \   | Height: (If you want to you can calculate it ;D)
- * \                  /   |
+ * \         °        /   |
  * |  \            /  |   |
  * |     \      /     |   |
  * |- - - - \/ - - - -|   -
