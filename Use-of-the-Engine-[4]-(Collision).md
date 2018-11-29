@@ -14,7 +14,64 @@ There are many types of Colliders, which **detect** the Collision:
 // Unsure if it will be implanted:
 * ModelCollider -> This collider will take the model of the Object (if there is one) and will try to mask it. So that this would be the most precise collision detection but also the most resourceful one...
 
+<pre><code>[...]
 
+/*
+ * Creating an Object with a name, position, size - rotation is set to 0
+ */
+GameObject obj = new GameObject("Rectangle", 0, 0, 6, 8, 0);
+
+/*
+ * Adding the AABB - Collider.
+ * This collider will take its parents position and size, to center itself around the object.
+ */
+obj.addComponent(new AABB());
+
+/*
+ * The collider:
+ * ° is the Objects position
+ *
+ *    Width: 6
+ * |-----------|
+ *  
+ * |- - - - - -|   -
+ * |           |   |
+ * |           |   |
+ * |           |   | Height: 8
+ * |     °     |   |
+ * |           |   |
+ * |           |   |
+ * |- - - - - -|   -
+ * 
+ */
+
+
+/*
+ * Rotating the object
+ */
+obj.getTransform().rotate(90);
+
+/*
+ * The collider:
+ * ° is the Objects position
+ *  
+ *  Width: (Don't know xD)
+ * |------------------|
+ * 
+ * |- - - - /\ - - - -|   -
+ * |     /      \     |   |
+ * |  /            \  |   |
+ * /                  \   | Height: (If you want to you can calculate it ;D)
+ * \                  /   |
+ * |  \            /  |   |
+ * |     \      /     |   |
+ * |- - - - \/ - - - -|   -
+ * 
+ */
+
+/
+
+[...]</code></pre>
 
 <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B3%5D-(GameObject)" class="previous">&laquo; Previous |</a>
 <a href="#" class="next">Next &raquo;</a>
