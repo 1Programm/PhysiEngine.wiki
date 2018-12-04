@@ -1,5 +1,5 @@
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B3%5D-(GameObject)" class="previous">&laquo; GameObject |</a>
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B5%5D-(Collision)" class="next">Collision &raquo;</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-(GameObject)" class="previous">&laquo; GameObject |</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-(Collision)" class="next">Collision &raquo;</a>
 # Component
 
 ([To Component class](https://github.com/1Programm/PhysiEngine/blob/master/PhysiEngine/src/com/github/physiengine/components/Component.java),
@@ -95,5 +95,5 @@ obj1.addComponent(new Material(100, 0.1f, 20));
 
 [...]</code></pre>
 
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B3%5D-(GameObject)" class="previous">&laquo; GameObject |</a>
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B5%5D-(Collision)" class="next">Collision &raquo;</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-(GameObject)" class="previous">&laquo; GameObject |</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-(Collision)" class="next">Collision &raquo;</a>
