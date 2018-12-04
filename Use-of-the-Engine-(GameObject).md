@@ -1,5 +1,5 @@
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B2%5D-(Tag-System)" class="previous">&laquo; Tag-System |</a>
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B4%5D-(GameObject-Component)" class="next">Component &raquo;</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-(Tag-System)" class="previous">&laquo; Tag-System |</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-(GameObject-Component)" class="next">Component &raquo;</a>
 
 # - GameObject -
 [(To GameObject class)](https://github.com/1Programm/PhysiEngine/blob/master/PhysiEngine/src/com/github/physiengine/object/GameObject.java)
@@ -41,5 +41,5 @@ GameObject obj5 = new GameObject(100, 100, 20, 20, 45);
 
 [...]</code></pre>
 
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B2%5D-(Tag-System)" class="previous">&laquo; Tag-System |</a>
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B4%5D-(GameObject-Component)" class="next">Component &raquo;</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-(Tag-System)" class="previous">&laquo; Tag-System |</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-(GameObject-Component)" class="next">Component &raquo;</a>
