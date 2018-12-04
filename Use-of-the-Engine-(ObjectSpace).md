@@ -21,8 +21,7 @@ They can be added to this list automatically.
 ObjectSpace space = new ObjectSpace(true);
 
 /* 
- * Creates a GamePlayer. It will handle GameLogic.
- * Pass in an empty GameState so it will set up an empty Game.
+ * Create an empty GamePlayer:
  */
 GamePlayer game = new GamePlayer(GameStats.Empty());
 
