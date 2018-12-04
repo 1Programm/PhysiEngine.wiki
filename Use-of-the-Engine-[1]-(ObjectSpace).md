@@ -62,18 +62,40 @@ ObjectSpace space3 = new ObjectSpace(false);
 GameObject obj2 = new GameObject();
 
 /*
- * Create a GameObject from a Space.
- * This creates an empty GameObject and adds it only to the space3!
+ * Make the Current space ignore the next GameObject
  */
-GameObject obj3 = space3.add();
+ObjectSpace.Ignore(1);
 
 /*
- * You can pass in the same parameters as you would when you create a GameObject
+ * Create a GameObject without automatically adding it:
  */
-GameObject obj4_0 = space3.add("Peter1");
-GameObject obj4_1 = space3.add("Peter2", 100, 100);
-GameObject obj4_2 = space3.add("Peter3", 100, 200, 2, 1);
-GameObject obj4_3 = space3.add("Peter", 200, 100, 3, 2.5f, 90);
+GameObject obj3 = new GameObject("MrNoSpace");
+
+/*
+ * Adding the GameObject to a Space manually
+ */
+space3.add(obj3);
+
+/*
+ * Ignore next 4 Objects:
+ */
+ObjectSpace.Ignore(4);
+
+GameObject obj4 = new GameObject("O1"); //None of these is added to a Space
+GameObject obj5 = new GameObject("O2");
+GameObject obj6 = new GameObject("O3");
+GameObject obj7 = new GameObject("O4");
+
+/*
+ * Ignore Objects until you say so:
+ */ 
+ObjectSpace.IgnoreStart();
+
+GameObject obj8 = new GameObject("O5");
+GameObject obj9 = new GameObject("O6");
+GameObject obj10 = new GameObject("O7");
+
+ObjectSpace.IgnoreStop();
 
 /*
  * Getting a GameObject with a specific name
