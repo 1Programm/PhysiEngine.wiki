@@ -1,5 +1,5 @@
-<a href="https://github.com/1Programm/PhysiEngine/wiki" class="previous">&laquo; Previous |</a>
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B0%5D-(FPSAnimator)" class="next">Next &raquo;</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki" class="previous">&laquo; Home |</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B0%5D-(FPSAnimator)" class="next">FPSAnimator &raquo;</a>
 
 This is a simple project, which started as a small idea and grew very fast into a complex PhysicsEngine.
 
@@ -9,5 +9,5 @@ Created by:
  - Byrus
  - Jafla
 
-<a href="https://github.com/1Programm/PhysiEngine/wiki" class="previous">&laquo; Previous |</a>
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B0%5D-(FPSAnimator)" class="next">Next &raquo;</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki" class="previous">&laquo; Home |</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B0%5D-(FPSAnimator)" class="next">FPSAnimator &raquo;</a>
