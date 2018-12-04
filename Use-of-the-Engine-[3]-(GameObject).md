@@ -44,6 +44,37 @@ GameObject obj5 = new GameObject(100, 100, 20, 20, 45);
 ### Components 
 [(To Components folder)](https://github.com/1Programm/PhysiEngine/tree/master/PhysiEngine/src/com/github/physiengine/components)
 
+There are two ways to add a component:
+ - Add a component without a special name:
+   <pre><code>[...]
+   
+   obj.addComponent(new Image());
+
+   [...]</code></pre>
+   -> When the components are added without a name, one can get the Component from searching for the Component - Class - Name in lower case.
+   <pre><code>[...]
+
+   //For an Image - Component
+   obj.getComponent("image");
+
+   //For a Model - Component
+   obj.getComponent("model");
+   [...]</code></pre>
+
+- Add a component with a special name:
+   <pre><code>[...]
+   
+   obj.addComponent("myImage", new Image());
+
+   [...]</code></pre>
+   -> The component is added under the name "myImage"
+   <pre><code>[...]
+
+   obj.getComponent("myImage");
+
+   [...]</code></pre>
+
+
 <pre><code>[...]
 
 /*
