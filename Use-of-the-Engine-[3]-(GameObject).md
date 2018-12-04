@@ -33,6 +33,11 @@ GameObject obj4 = new GameObject("Herbem", 200, 30, 2, 5.5f);
  */
 GameObject obj4 = new GameObject("Herbem", 34, 2110, 1, 0.5f, 174);
 
+/*
+ * You can create an Object without a name:
+ */
+GameObject obj5 = new GameObject(100, 100, 20, 20, 45);
+
 
 [...]</code></pre>
 
