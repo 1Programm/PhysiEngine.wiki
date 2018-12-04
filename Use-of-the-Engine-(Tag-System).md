@@ -1,5 +1,5 @@
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-engine-%5B1%5D-(ObjectSpace)" class="previous">&laquo; ObjectSpace |</a>
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B3%5D-(GameObject)" class="next">GameObject &raquo;</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-engine-(ObjectSpace)" class="previous">&laquo; ObjectSpace |</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-(GameObject)" class="next">GameObject &raquo;</a>
 
 # - Tag System -
 
@@ -113,5 +113,5 @@ GameObject taggedObject = space.getObject(Tag.Entity); // Returns the player Gam
 
 [...]</code></pre>
 
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-engine-%5B1%5D-(ObjectSpace)" class="previous">&laquo; ObjectSpace |</a>
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B3%5D-(GameObject)" class="next">GameObject &raquo;</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-engine-(ObjectSpace)" class="previous">&laquo; ObjectSpace |</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-(GameObject)" class="next">GameObject &raquo;</a>
