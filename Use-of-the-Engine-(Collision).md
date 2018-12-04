@@ -3,6 +3,9 @@
 
 # - Collision -
 
+# VERALTET !!! MOVE COLLISION TO "COLLIDER" UNDER COMPONENTS
+
+
 The Collision can be splitted into two main parts:
 1. **Collision detection** (Getting Information about the Collision if there is one)
 2. **Collision Solution** (Moving the object so that it will not collide anymore)
