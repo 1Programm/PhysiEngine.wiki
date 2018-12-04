@@ -6,7 +6,8 @@
 <li> <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-engine-%5B1%5D-(ObjectSpace)">ObjectSpace</a></li>
 <li> <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B2%5D-(Tag-System)">Tag System</a></li>
 <li> <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B3%5D-(GameObject)">GameObject</a></li>
-<details><summary>Components</summary>
+<li> <a href="https://github.com/1Programm/PhysiEngine/wiki/GameObject---Component">Component</a></li>
+<details><summary>The Components</summary>
 <ul>
 <li> <a href="#">Image</a></li></lu></details>
 <li> <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B4%5D-(Collision)">Collision</a></li>
