@@ -8,6 +8,9 @@
 The class ObjectSpace is basically just a list for GameObjects. <br>
 They can be added to this list automatically.
 
+
+Use the ObjectSpace with the GamePlayer:
+
 <pre><code>[...]
 
 /*
@@ -18,14 +21,15 @@ They can be added to this list automatically.
 ObjectSpace space = new ObjectSpace(true);
 
 /* 
- * Creates a loop on another thread, which will be updated 60 times per second
+ * Creates a GamePlayer. It will handle GameLogic.
+ * Pass in an empty GameState so it will set up an empty Game.
  */
-FPSAnimator anim = new FPSAnimator(60);
+GamePlayer game = new GamePlayer(GameStats.Empty());
 
 /*
- * Tells the animator to automatically update and handle the objects in this space
+ * Tell the GamePlayer to update and handle all Objects in this space.
  */
-anim.setSpace(space);
+game.addSpace(space);
 
 [...]
 </code></pre>
