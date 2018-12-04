@@ -15,6 +15,11 @@ It can be used to update a method or automate updating GameObjects
 FPSAnimator anim = new FPSAnimator(60);
 
 /*
+ * You can decide if you want to print out the Fps and updates by the animator
+ */
+anim.showFPS(true);
+
+/*
  * You can pass in a method which will be called every time the anim is updated
  */
 UpdateMethod update = () -> {
