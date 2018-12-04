@@ -74,6 +74,7 @@ There are two ways to add a component:
 
    [...]</code></pre>
 
+Further examples: 
 
 <pre><code>[...]
 
