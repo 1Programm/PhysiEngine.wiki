@@ -1,4 +1,4 @@
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B4%5D-(GameObject-Component)" class="previous">&laquo; Component |</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-(GameObject-Component)" class="previous">&laquo; Component |</a>
 <a href="#" class="next">Next &raquo;</a>
 
 # - Collision -
@@ -73,5 +73,5 @@ obj.getTransform().rotate(90);
 
 [...]</code></pre>
 
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B4%5D-(GameObject-Component)" class="previous">&laquo; Component |</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-(GameObject-Component)" class="previous">&laquo; Component |</a>
 <a href="#" class="next">Next &raquo;</a>
