@@ -3,10 +3,7 @@
 
 # GamePlayer
 
-[(Go to the GamePlayer class)](https://github.com/1Programm/PhysiEngine/blob/master/PhysiEngine/src/com/github/physiengine/engine/GamePlayer.java)
-
-[(Go to the GamePlaying class)] (https://github.com/1Programm/PhysiEngine/blob/master/PhysiEngine/src/com/github/physiengine/engine/GamePlayer.java)
-
+[(Go to the GamePlayer class)](https://github.com/1Programm/PhysiEngine/blob/master/PhysiEngine/src/com/github/physiengine/engine/GamePlayer
 
 
 The GamePlayer is the main Part of the Engine. 
