@@ -1,4 +1,4 @@
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B2%5D-(Tag-System)" class="previous">&laquo; Previous |</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B2%5D-(Tag-System)" class="previous">&laquo; Tag-System |</a>
 <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B4%5D-(Collision)" class="next">Next &raquo;</a>
 
 # - GameObject -
@@ -41,5 +41,5 @@ GameObject obj5 = new GameObject(100, 100, 20, 20, 45);
 
 [...]</code></pre>
 
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B2%5D-(Tag-System)" class="previous">&laquo; Previous |</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B2%5D-(Tag-System)" class="previous">&laquo; Tag-System |</a>
 <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B4%5D-(Collision)" class="next">Next &raquo;</a>
