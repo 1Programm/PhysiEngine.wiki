@@ -61,6 +61,12 @@ ObjectSpace space3 = new ObjectSpace(false);
  */
 GameObject obj2 = new GameObject();
 
+[...]</code></pre>
+
+### Not adding GameObjects:
+
+<pre><code>[...]
+
 /*
  * Make the Current space ignore the next GameObject
  */
@@ -75,6 +81,8 @@ GameObject obj3 = new GameObject("MrNoSpace");
  * Adding the GameObject to a Space manually
  */
 space3.add(obj3);
+
+
 
 /*
  * Ignore next 4 Objects:
@@ -97,11 +105,21 @@ GameObject obj10 = new GameObject("O7");
 
 ObjectSpace.IgnoreStop();
 
+[...]</code></pre>
+
+### Getting Objects from a Space
+
+<pre><code>[...]
+
 /*
- * Getting a GameObject with a specific name
- * (String)
+ * Get the first GameObject with a specific name
  */
-GameObject namedObject = space3.getObject("Peter3");
+GameObject namedObject = space3.getFirstObject("Peter3");
+
+/*
+ * Get all GameObjects with a specific name
+ */
+GameObject[] namedObjects = space3.getObjects("Peter3");
 
 [...]
 </code></pre>
