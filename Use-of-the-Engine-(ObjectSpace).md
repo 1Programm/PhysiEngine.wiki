@@ -109,6 +109,20 @@ GameObject obj10 = new GameObject("O7");
 
 ObjectSpace.IgnoreStop();
 
+
+/*
+ * Canceling the automatic adding:
+ */
+ObjectSpace space4 = new ObjectSpace(true);
+
+ObjectSpace.CloseOpenSpace();
+
+/*
+ * Creating a GameObject. It will not be added to an ObjectSpace.
+ */
+GameObject newObject = new GameObject("Thomas");
+
+
 [...]</code></pre>
 
 ### Getting Objects from a Space
