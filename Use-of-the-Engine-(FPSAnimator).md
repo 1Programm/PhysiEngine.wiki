@@ -1,5 +1,5 @@
 <a href="https://github.com/1Programm/PhysiEngine/wiki/Introduction" class="previous">&laquo; Introduction |</a>
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B1%5D-(GamePLayer)" class="next">GamePlayer &raquo;</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-(GamePLayer)" class="next">GamePlayer &raquo;</a>
 
 # - FPSAnimator -
 [(To FPSAnimator class)](https://github.com/1Programm/PhysiEngine/blob/master/PhysiEngine/src/com/github/physiengine/engine/FPSAnimator.java)
@@ -32,4 +32,4 @@ anim.start();
 </code></pre>
 
 <a href="https://github.com/1Programm/PhysiEngine/wiki/Introduction" class="previous">&laquo; Introduction |</a>
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B1%5D-(GamePLayer)" class="next">GamePlayer &raquo;</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-(GamePLayer)" class="next">GamePlayer &raquo;</a>
