@@ -1,7 +1,7 @@
 # Component
 
-[(To Component class)](https://github.com/1Programm/PhysiEngine/blob/master/PhysiEngine/src/com/github/physiengine/components/Component.java)
-[(To Components folder)](https://github.com/1Programm/PhysiEngine/tree/master/PhysiEngine/src/com/github/physiengine/components)
+([To Component class](https://github.com/1Programm/PhysiEngine/blob/master/PhysiEngine/src/com/github/physiengine/components/Component.java),
+[To Components folder](https://github.com/1Programm/PhysiEngine/tree/master/PhysiEngine/src/com/github/physiengine/components))
 
 There are two ways to add a component:
  - Add a component without a special name:
