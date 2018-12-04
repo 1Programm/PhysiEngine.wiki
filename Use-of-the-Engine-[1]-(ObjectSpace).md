@@ -1,4 +1,4 @@
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B0%5D-(FPSAnimator)" class="previous">&laquo; FPSAnimator |</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B1%5D-(GamePlayer)" class="previous">&laquo; GamePlayer |</a>
 <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B2%5D-(Tag-System)" class="next">Tag-System &raquo;</a>
 
 # - ObjectSpace -
@@ -128,5 +128,5 @@ GameObject[] namedObjects = space3.getObjects("Peter3");
 [...]
 </code></pre>
 
-<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B0%5D-(FPSAnimator)" class="previous">&laquo; FPSAnimator |</a>
+<a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B1%5D-(GamePlayer)" class="previous">&laquo; GamePlayer |</a>
 <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-%5B2%5D-(Tag-System)" class="next">Tag-System &raquo;</a>
