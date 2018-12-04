@@ -9,7 +9,7 @@ The class ObjectSpace is basically just a list for GameObjects. <br>
 They can be added to this list automatically.
 
 
-Use the ObjectSpace with the GamePlayer:
+### Use the ObjectSpace with the GamePlayer:
 
 <pre><code>[...]
 
