@@ -12,5 +12,9 @@ One can use it to easily update GameObjects and handle events such as collision 
 Otherwise one can create their own game - framework.
 
 
+### GameStats
+
+The GamePlayer uses a class called GameStats.
+
 <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-(FPSAnimator)" class="previous">&laquo; FPSAnimator |</a>
 <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-engine-(ObjectSpace)" class="next">ObjectSpace &raquo;</a>
