@@ -14,7 +14,13 @@ Otherwise one can create their own game - framework.
 
 ### GameStats
 
-The GamePlayer uses a class called GameStats.
+The GamePlayer takes in a parameter of the Class GameStats
+
+The GameStats - class is a way to set up global Variables for your Game, which can be stored and loaded.
+
+The GamePlayer will look for specific Variables in the GameStats to set up stuff.
+
+The GameStats class passed into the GamePlayer constructor needs to have a „FPS“ Integer - Variable. It also needs „WINDOW_WIDTH“ and „WINDOW_HEIGHT“ to set up the Frame of the game.
 
 <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-Engine-(FPSAnimator)" class="previous">&laquo; FPSAnimator |</a>
 <a href="https://github.com/1Programm/PhysiEngine/wiki/Use-of-the-engine-(ObjectSpace)" class="next">ObjectSpace &raquo;</a>
